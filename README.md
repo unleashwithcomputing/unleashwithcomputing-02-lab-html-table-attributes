@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/unleash-with-computing-horizontal-logo.png" alt="UNLEASH WITH COMPUTING" width="800">
+</p>
+
 # HTML Table Attributes Lab
 
 ## Overview
