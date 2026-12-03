@@ -1,0 +1,12 @@
+{
+  "name": "unleashwithcomputing-02-lab-html-table-attributes",
+  "version": "1.0.0",
+  "description": "UNLEASHWITHCOMPUTING HTML Table Attributes Lab",
+  "type": "module",
+  "scripts": {
+    "test": "unleashwithcomputing-test run"
+  },
+  "devDependencies": {
+    "unleashwithcomputing-testing": "github:unleashwithcomputing/unleashwithcomputing-testing"
+  }
+}

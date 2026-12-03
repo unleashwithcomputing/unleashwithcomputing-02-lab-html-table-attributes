@@ -1,0 +1,17 @@
+{
+  "id": "html-table-attributes",
+
+  "title": "HTML Table Attributes",
+
+  "language": "html",
+
+  "entry": "starter/index.html",
+
+  "provider": "local",
+
+  "tests": "./private-tests",
+
+  "lesson": "lesson-04",
+
+  "version": "1.0.0"
+}

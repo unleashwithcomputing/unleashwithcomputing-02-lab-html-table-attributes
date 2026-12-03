@@ -1,0 +1,78 @@
+{
+  "requirements": [
+    {
+      "id": "table-exists",
+      "name": "The page should contain a table",
+      "points": 1,
+      "check": {
+        "type": "element",
+        "selector": "table"
+      }
+    },
+
+    {
+      "id": "table-caption",
+      "name": "The table should contain a caption",
+      "points": 1,
+      "check": {
+        "type": "element",
+        "selector": "table caption"
+      }
+    },
+
+    {
+      "id": "column-headers",
+      "name": "The table should contain three column headers",
+      "points": 1,
+      "check": {
+        "type": "count",
+        "selector": "table th",
+        "minimum": 3
+      }
+    },
+
+    {
+      "id": "header-scope",
+      "name": "Column headers should use scope attributes",
+      "points": 1,
+      "check": {
+        "type": "attribute",
+        "selector": "table th",
+        "attribute": "scope"
+      }
+    },
+
+    {
+      "id": "menu-items",
+      "name": "The menu should contain at least three items",
+      "points": 1,
+      "check": {
+        "type": "count",
+        "selector": "table tbody tr",
+        "minimum": 3
+      }
+    },
+
+    {
+      "id": "colspan",
+      "name": "The table should use colspan",
+      "points": 1,
+      "check": {
+        "type": "attribute",
+        "selector": "[colspan]",
+        "attribute": "colspan"
+      }
+    },
+
+    {
+      "id": "rowspan",
+      "name": "The table should use rowspan",
+      "points": 1,
+      "check": {
+        "type": "attribute",
+        "selector": "[rowspan]",
+        "attribute": "rowspan"
+      }
+    }
+  ]
+}
